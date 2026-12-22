@@ -14,7 +14,7 @@ Static website for franc-tech.com: plain HTML and CSS, no build step. Hosted on 
 1. **Forms.** Create a free account at https://formspree.io, make 3 forms (Trial, Contact, Newsletter), and replace
    `YOUR_TRIAL_FORM_ID`, `YOUR_CONTACT_FORM_ID` and `YOUR_NEWSLETTER_FORM_ID` in the form `action` URLs.
    Until then, the forms show their thank-you message but send nothing.
-2. **Fill the [brackets]:** trial offer, number of homes, founding story, founder bios, launch area, hours, FAQ answers.
+2. **Fill the [brackets]:** trial offer, number of homes, founding story, founder bios, launch area, FAQ answers.
 3. **Social links:** replace `href="#"` on Instagram, TikTok and LinkedIn.
 4. **Founder photos:** add them to `assets/` and swap the grey "photo" boxes on the About page for `<img>` tags.
 5. **Blog post:** paste the text of the first post into `posts/first-step.html`.
