@@ -3,7 +3,7 @@
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
 
-  // Forms send to Formspree (https://formspree.io). Replace YOUR_..._FORM_ID in each form's action.
+  // Forms send to Formspree (https://formspree.io). All three forms post to one Formspree form; the hidden "form" field says which one.
   document.querySelectorAll('form[data-async]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
