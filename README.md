@@ -7,7 +7,7 @@ Static website for franc-tech.com: plain HTML and CSS, no build step. Hosted on 
 - `about.html`: About (story, prototype photo, founders, values)
 - `blog.html`: Blog (featured post, posts, category filters, newsletter signup)
 - `contact.html`: Contact (form and details)
-- `posts/first-step.html`: the Nov 17, 2025 blog post
+- `posts/history-of-home-automation.html`: the first blog post
 - `assets/`: styles, script, logo, pictures
 
 ## Before going live
@@ -17,7 +17,7 @@ Static website for franc-tech.com: plain HTML and CSS, no build step. Hosted on 
 2. **Fill the [brackets]:** trial offer, number of homes, founding story, founder bios, FAQ answers.
 3. **Social links:** replace `href="#"` on Instagram, TikTok and LinkedIn.
 4. **Founder photos:** add them to `assets/` and swap the grey "photo" boxes on the About page for `<img>` tags.
-5. **Blog post:** paste the text of the first post into `posts/first-step.html`.
+5. **Blog post:** add new posts by copying `posts/history-of-home-automation.html`.
 6. **Demo video:** when ready, swap the `.video-box` in `index.html` for the YouTube embed noted in the comment there.
 
 ## Custom domain

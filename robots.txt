@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://franc-tech.com/sitemap.xml
