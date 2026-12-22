@@ -155,3 +155,11 @@ figcaption{margin-top:12px;font-size:15px;color:#4A5568}
   .panel,.form-card{padding:28px}
   .featured .body{padding:28px}
 }
+
+/* demo video and app screens */
+.video-frame{margin-top:36px;border-radius:24px;overflow:hidden;background:#0E1726;box-shadow:0 20px 50px rgba(14,23,38,.25)}
+.video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0E1726}
+.shots-kiosk{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.shots-phone{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px;margin:40px auto 0;align-items:start}
+.shots-kiosk img,.shots-phone img{width:100%;height:auto;border-radius:14px;box-shadow:0 12px 30px rgba(14,23,38,.18)}
+@media (max-width:600px){.shots-phone{grid-template-columns:repeat(2,minmax(0,1fr))}}
