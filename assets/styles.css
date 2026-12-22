@@ -2,7 +2,7 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#0E1726;background:#FBFDFD;line-height:1.5}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;margin:0;line-height:1.15}
 p{margin:0}
 a{color:#B45309}a:hover{color:#92400E}
@@ -164,3 +164,4 @@ figcaption{margin-top:12px;font-size:15px;color:#4A5568}
 .shots-kiosk img,.shots-phone img{width:100%;height:auto;border-radius:14px;box-shadow:0 12px 30px rgba(14,23,38,.18)}
 @media (max-width:600px){.shots-phone{grid-template-columns:repeat(2,minmax(0,1fr))}}
 a[href^="mailto:"]{overflow-wrap:anywhere}
+@media (max-width:640px){.video-frame{margin-left:-24px;margin-right:-24px;border-radius:0}}
