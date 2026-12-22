@@ -12,7 +12,7 @@
       if (card) card.classList.remove('failed');
       if (form.action.indexOf('YOUR_') !== -1) {
         console.warn('Form not connected yet: set a Formspree form ID in the form action.');
-        if (card) card.classList.add('sent');
+        if (card) card.classList.add('failed');
         return;
       }
       if (btn) btn.disabled = true;
